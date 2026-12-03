@@ -6,7 +6,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev), extracted from the observability layer running inside [zambo.dev](https://zambo.dev)'s MCP server: 153 tools, 37 on the default surface.
+Built by [Brennan Zambo](https://zambo.dev), extracted from the observability layer running inside [zambo.dev](https://zambo.dev)'s MCP server: 153 tools.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
@@ -196,7 +196,7 @@ const result = await trackedCascade({ providers, messages });
 - [ai-cascade](https://github.com/zambodotdev/ai-cascade) : multi-provider LLM fallback (pairs perfectly)
 - [mcp-shield](https://github.com/zambodotdev/mcp-shield) : security middleware for MCP servers
 - [mcp-pay](https://github.com/zambodotdev/mcp-pay) : x402 billing for MCP tools
-- [zambo.dev](https://zambo.dev) : 153 tools behind one MCP connection (37 on the default surface), with agent-ledger tracking in production
+- [zambo.dev](https://zambo.dev) : 153 tools behind one MCP connection, with agent-ledger tracking in production
 
 ---
 
