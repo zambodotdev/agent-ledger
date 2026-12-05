@@ -1,5 +1,7 @@
 # agent-ledger
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 > AI agent call tracking, cost analysis, and audit log. Wrap any tool or LLM call. Full ledger in memory. Export to JSON or CSV. The Stripe dashboard for your agents. Zero dependencies.
 
 [![npm version](https://img.shields.io/npm/v/zambo-agent-ledger.svg)](https://npmjs.com/package/zambo-agent-ledger)
