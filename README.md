@@ -213,7 +213,7 @@ every call returns a receipt. a receipt proves the saved bytes are unchanged. it
 
 ## Pair the ledger with receipts anyone can check
 
-agent-ledger records what your agents did and what it cost, in your own stack (410 downloads last month). Zambo is the hosted side of the same idea: every call at https://zambo.dev/mcp returns a verifiable receipt, so work your ledger tracks can be proven to a third party, not just logged for yourself.
+agent-ledger records what your agents did and what it cost, in your own stack. Zambo is the hosted side of the same idea: every call at https://zambo.dev/mcp returns a verifiable receipt, so work your ledger tracks can be proven to a third party, not just logged for yourself.
 
 ```bash
 npm install zambo-agent-ledger
