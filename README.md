@@ -1,6 +1,6 @@
 # agent-ledger
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 > AI agent call tracking, cost analysis, and audit log. Wrap any tool or LLM call. Full ledger in memory. Export to JSON or CSV. The Stripe dashboard for your agents. Zero dependencies.
 
@@ -8,7 +8,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev), extracted from the observability layer running inside [zambo.dev](https://zambo.dev)'s MCP server: 153 tools.
+Built by [Brennan Zambo](https://zambo.dev), extracted from the observability layer running inside [zambo.dev](https://zambo.dev)'s MCP server: 154 tools.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
@@ -198,7 +198,7 @@ const result = await trackedCascade({ providers, messages });
 - [ai-cascade](https://github.com/zambodotdev/ai-cascade) : multi-provider LLM fallback (pairs perfectly)
 - [mcp-shield](https://github.com/zambodotdev/mcp-shield) : security middleware for MCP servers
 - [mcp-pay](https://github.com/zambodotdev/mcp-pay) : x402 billing for MCP tools
-- [zambo.dev](https://zambo.dev) : 153 tools behind one MCP connection, with agent-ledger tracking in production
+- [zambo.dev](https://zambo.dev) : 154 tools behind one MCP connection, with agent-ledger tracking in production
 
 ---
 
@@ -220,4 +220,4 @@ npm install zambo-agent-ledger
 ```
 
 Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
-Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
